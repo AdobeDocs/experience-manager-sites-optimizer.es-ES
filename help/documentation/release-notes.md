@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: e522ca835da67851faebe486165ba8f7fc850998
+source-git-commit: 13b7b57ec635aa7d353bb3efe5edab8e1ea53ae8
 workflow-type: tm+mt
-source-wordcount: '4702'
+source-wordcount: '5248'
 ht-degree: 1%
 ---
 
@@ -19,23 +19,56 @@ Esta página documenta las últimas actualizaciones, nuevas funciones y mejoras 
 
 Las características marcadas **(acceso anticipado)** están disponibles bajo petición; póngase en contacto con el equipo de su cuenta o con el ingeniero de éxito del cliente para habilitarlas en su organización.
 
-## Del 9 al 12 de noviembre de 2026 {#november-9-12-2026}
+## 16-18 de noviembre de 2026 {#november-16-18-2026}
+
+### Nuevas funciones
+
+- **Preparación personal del agente (acceso anticipado)**: revise la puntuación de preparación del sitio, los resultados de las tareas probadas y las mejoras prioritarias para los agentes de IA personales cuando haya resultados disponibles.
+
+### Mejoras
+
+- **Exportación de correcciones implementadas**: exporte correcciones de la ficha **Implementadas** a CSV con fechas de implementación, incluidos los nombres de archivo de imagen y las direcciones URL para las correcciones de texto alternativo.
+- **Tasas de conversión de tráfico de pago (acceso anticipado)**: consulte las tasas de conversión de Adobe Analytics por página en el informe Tráfico de pago y su exportación a CSV cuando haya datos de conversión disponibles para el período seleccionado.
+- **Perspectivas de prueba**: las tarjetas de métricas de prueba ahora se adaptan a pantallas más pequeñas y explican que la actualización desbloquea perspectivas adicionales de accesibilidad y estado del sitio.
+- **Conexión de Jira Cloud**: la configuración ahora identifica explícitamente a Jira Cloud en la tarjeta de conexión y en la acción, aclarando a qué servicio Jira puede conectarse.
+
+### Correcciones de errores
+
+- El Monitor de estado del sitio ahora conserva los resultados existentes cuando se deshabilita una auditoría y utiliza la idoneidad de la auditoría coherente para las puntuaciones y las pestañas de problemas.
+- Las puntuaciones de categoría del Monitor de estado del sitio permanecen alineadas en las filas de la página, incluso cuando faltan algunas puntuaciones o las etiquetas se ajustan en otros idiomas.
+- Las sugerencias canónicas ya no recomiendan cambiar una asignación que parece intencionada sin explicar la opción de revisión, y las directrices ahora recomiendan en lugar de requerir direcciones URL absolutas.
+- Las correcciones de código de accesibilidad confirmadas ahora muestran **Activo** en lugar de **Parche listo** y ya no le piden que confirme la implementación.
+- Texto alternativo **Detalles** ya no muestra controles de selección o de acción masiva cuando no hay disponibles correcciones automáticas ni creación de tickets Jira.
+- Los mosaicos de recuento de perfiles del sitio ya no incluyen la palabra en inglés &quot;of&quot; cuando se selecciona otro idioma.
+
+## Del 9 al 15 de noviembre de 2026 {#november-9-15-2026}
 
 ### Nuevas funciones
 
 - **Oportunidades de accesibilidad adicionales (acceso anticipado)**: encuentre el acceso mediante el teclado, el idioma y título de la página, la tabla de datos, los medios y el movimiento, y los problemas de espaciado y tamaño de destino como oportunidades de accesibilidad independientes, cada una con su propia página de detalles.
+- **Tráfico de agente personal (acceso anticipado)**: revise el tráfico estimado de los agentes de inteligencia artificial personal, incluida la actividad diaria y las páginas que solicitan con mayor frecuencia, cuando las mediciones de tráfico están disponibles para su sitio.
 
 ### Mejoras
 
 - **Panel de elementos de comprobación preliminar** — La sección **Elemento** muestra ahora una miniatura de imagen o texto legible en lugar de un selector CSS cuando puede, y le permite copiar el texto del elemento o el selector CSS.
 - **Comprobación canónica de comprobaciones de HTTPS**: La auditoría canónica ahora marca una URL canónica que usa `http://` en lugar de `https://`, en lugar de marcar una URL canónica cuyo protocolo difiere del de la página.
 - **Priorización de correcciones de Core Web Vitals**: la pestaña **Actual** ahora enumera los problemas de Core Web Vitals con las revisiones de código más exhaustivas probadas primero, para que pueda empezar con las correcciones más fiables.
+- **Directrices de Core Web Vitals**: las sugerencias solo de orientación ahora identifican la métrica afectada y el tipo de corrección, lo que facilita la comprensión de los cambios recomendados cuando no hay disponible ningún parche de código.
+- **Vínculos internos rotos en el Administrador de varios sitios de AEM (acceso anticipado)**: al implementar una corrección para un vínculo interno roto heredado al Autor de AEM, elija si corregir la página de origen o la copia local.
+- **Acciones de optimización de agentes personales (acceso anticipado)**: las oportunidades vinculadas ahora distinguen las correcciones listas para implementar de los parches de código que necesitan revisión y muestran recuentos de correcciones listas e implementadas cuando están disponibles.
+- **Exclusiones de informes de accesibilidad**: los informes ahora identifican cuántos problemas omitidos excluyen cuando esa información está disponible. Los mensajes de omisión y reversión explican que los cambios se aplican al siguiente informe de accesibilidad.
+- **Informes de tráfico de pago de Adobe Analytics (acceso anticipado)**: cambie entre la supervisión de usuarios reales y Adobe Analytics en el Informe de tráfico de pago cuando los datos de tráfico de pago de Adobe Analytics estén disponibles durante el período seleccionado.
 
 ### Correcciones de errores
 
 - Se ha corregido un problema que podía ocultar una oportunidad en las fichas **Actual** e **Implementado**.
 - El vínculo Directrices del usuario de IA en la información de IA ahora se abre en el idioma seleccionado.
 - Los anuncios de Novedades ahora se muestran en chino simplificado y tradicional en lugar de en inglés.
+- Se ha corregido un problema que impedía a los usuarios con la función Sugerencia automática editar sugerencias de vínculos rotos, texto alternativo y metadatos.
+- Core Web Vitals ahora deshabilita **Seleccionar todo** cuando no se pueden seleccionar sugerencias y explica por qué, incluso cuando los parches solo están disponibles para descargar.
+- Los cuadros de diálogo de implementación ahora permanecen abiertos mientras se procesa una solicitud de implementación, en lugar de cerrarse inmediatamente.
+- La implementación de texto alternativo ahora explica cuándo no se puede determinar la página original y cuándo el destino **Source** no está disponible.
+- La cobertura de auditoría en Configuración ahora enumera las comprobaciones de cadena de redireccionamiento habilitadas en lugar de las comprobaciones de página de error 404 y describe la sección como una vista de solo lectura de las auditorías disponibles.
 
 ## Del 2 al 8 de noviembre de 2026 {#november-2-8-2026}
 
