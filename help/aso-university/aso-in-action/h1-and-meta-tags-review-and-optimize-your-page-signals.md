@@ -124,7 +124,7 @@ Borrar encabezados, títulos y descripciones puede facilitar la comprensión del
 
 ### Documentación relacionada
 
-- [Introducción a Adobe Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-- [Oportunidad de metadatos que faltan o no son válidos](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+- [Introducción a Adobe Sites Optimizer](https://experienceleague.adobe.com/es/docs/experience-manager-sites-optimizer/content/documentation/basics)
+- [Oportunidad de metadatos que faltan o no son válidos](https://experienceleague.adobe.com/es/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 - [Cómo genera Google los vínculos de título](https://developers.google.com/search/docs/appearance/title-link)
 - [Cómo genera Google los fragmentos de búsqueda](https://developers.google.com/search/docs/appearance/snippet)
