@@ -1,17 +1,17 @@
 ---
-title: 'Introducción a ASO: Su primer recorrido por productos'
-description: Recorra la interfaz del producto y vea dónde encontrar y revisar las oportunidades de optimización.
+title: 'Vínculos internos rotos: Buscar y corregir problemas de navegación'
+description: Explique cómo los vínculos internos rotos afectan a la navegación y cómo revisarlos y solucionarlos en Adobe Sites Optimizer.
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '123'
+source-wordcount: '135'
 ht-degree: 2%
 ---
-# Introducción a ASO: Su primer recorrido por productos
+# Vínculos internos rotos: Buscar y corregir problemas de navegación
 
 [!BADGE Próximamente]{type=Informative tooltip="Esta lección llegará pronto. Vuelva a buscar actualizaciones."}
 
@@ -24,8 +24,8 @@ Esta lección muestra la oportunidad, el flujo de trabajo admitido en Sites Opti
 
 ## Qué aprenderá
 
-* Recorra la interfaz del producto y vea dónde encontrar y revisar las oportunidades de optimización.
+* Explique cómo los vínculos internos rotos afectan a la navegación y cómo revisarlos y solucionarlos en Adobe Sites Optimizer.
 
-![Vídeo próximamente: Introducción a ASO: Su primer recorrido por el producto](../assets/coming-soon.png)
+![Vídeo próximamente: Vínculos internos rotos: Buscar y corregir problemas de navegación](../assets/coming-soon.png)
 
 Para obtener instrucciones y requisitos detallados, consulte la [documentación de Sites Optimizer](../../documentation/overview.md).

@@ -1,17 +1,17 @@
 ---
-title: Explicación del informe de pago
-description: Consulte el Informe de pago de ASO, interprete sus conclusiones e identifique prioridades de optimización de sitios web procesables.
+title: 'Texto alternativo de la imagen: revise y mejore sus descripciones'
+description: Explique el propósito del texto alternativo y demuestre cómo revisar las sugerencias para obtener descripciones de imágenes más útiles.
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '113'
+source-wordcount: '131'
 ht-degree: 2%
 ---
-# Explicación del informe de pago
+# Texto alternativo de la imagen: revise y mejore sus descripciones
 
 [!BADGE Próximamente]{type=Informative tooltip="Esta lección llegará pronto. Vuelva a buscar actualizaciones."}
 
@@ -24,8 +24,8 @@ Esta lección muestra la oportunidad, el flujo de trabajo admitido en Sites Opti
 
 ## Qué aprenderá
 
-* Consulte el Informe de pago de ASO, interprete sus conclusiones e identifique prioridades de optimización de sitios web procesables.
+* Explique el propósito del texto alternativo y demuestre cómo revisar las sugerencias para obtener descripciones de imágenes más útiles.
 
-![Vídeo próximamente: Explicación del informe de pago](../assets/coming-soon.png)
+![Vídeo próximamente: Texto alternativo de imagen: revise y mejore sus descripciones](../assets/coming-soon.png)
 
 Para obtener instrucciones y requisitos detallados, consulte la [documentación de Sites Optimizer](../../documentation/overview.md).

@@ -1,17 +1,17 @@
 ---
-title: 'Actualización del contenido: cuándo y por qué actualizar las páginas'
-description: Descubra qué hace que el contenido quede obsoleto y cómo ASO le ayuda a identificar páginas que pueden necesitar atención.
+title: 'Corrección automática en Source: Revisar y aplicar sus optimizaciones'
+description: Explique lo que significa fijar en origen y demuestre el proceso de revisión y aplicación para una oportunidad respaldada.
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '132'
+source-wordcount: '131'
 ht-degree: 2%
 ---
-# Actualización del contenido: cuándo y por qué actualizar las páginas
+# Corrección automática en Source: Revisar y aplicar sus optimizaciones
 
 [!BADGE Próximamente]{type=Informative tooltip="Esta lección llegará pronto. Vuelva a buscar actualizaciones."}
 
@@ -24,8 +24,8 @@ Esta lección muestra la oportunidad, el flujo de trabajo admitido en Sites Opti
 
 ## Qué aprenderá
 
-* Descubra qué hace que el contenido quede obsoleto y cómo ASO le ayuda a identificar páginas que pueden necesitar atención.
+* Explique lo que significa fijar en origen y demuestre el proceso de revisión y aplicación para una oportunidad respaldada.
 
-![Vídeo próximamente: Actualización del contenido: cuándo y por qué actualizar las páginas](../assets/coming-soon.png)
+![Vídeo próximamente: corregir automáticamente en Source: revisar y aplicar las optimizaciones](../assets/coming-soon.png)
 
 Para obtener instrucciones y requisitos detallados, consulte la [documentación de Sites Optimizer](../../documentation/overview.md).
