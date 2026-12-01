@@ -1,9 +1,9 @@
 ---
 title: Adobe Sites Optimizer University
 description: Conozca la optimización de los sitios web y los conceptos básicos de SEO y cómo actuar en función de las oportunidades de Adobe Experience Manager Sites Optimizer con Sites Optimizer University.
-source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
+source-git-commit: 8423651f28742ea9a9e0d70901e7c47d50a1acc2
 workflow-type: tm+mt
-source-wordcount: '391'
+source-wordcount: '379'
 ht-degree: 3%
 ---
 
@@ -25,7 +25,7 @@ Explore los desarrollos en búsqueda e IA, y comprenda lo que significan para su
 
 ¿Qué es un agente de inteligencia artificial personal?
 
-**Próximamente.** Explique qué son los agentes de IA personales, en qué se diferencian de los bots de chat y cómo pueden ayudar a las personas a completar tareas.
+Explique qué son los agentes de IA personales, en qué se diferencian de los bots de chat y cómo pueden ayudar a las personas a completar tareas.
 
 [Próximamente](news-and-insights/what-is-a-personal-ai-agent.md)
 :::
@@ -41,7 +41,7 @@ Comprenda qué significan las oportunidades de Adobe Sites Optimizer, por qué i
 
 Corrección automática en Source: Revisar y aplicar sus optimizaciones
 
-**Próximamente.** Explique lo que significa fijar en origen y demuestre el proceso de revisión y aplicación para una oportunidad respaldada.
+Explique lo que significa fijar en origen y demuestre el proceso de revisión y aplicación para una oportunidad respaldada.
 
 [Próximamente](aso-in-action/autofix-at-source-review-and-apply-your-optimizations.md)
 :::
@@ -50,7 +50,7 @@ Corrección automática en Source: Revisar y aplicar sus optimizaciones
 
 Vínculos internos rotos: Buscar y corregir problemas de navegación
 
-**Próximamente.** Explique cómo los vínculos internos rotos afectan a la navegación y cómo revisarlos y solucionarlos en Adobe Sites Optimizer.
+Explique cómo los vínculos internos rotos afectan a la navegación y cómo revisarlos y solucionarlos en Adobe Sites Optimizer.
 
 [Próximamente](aso-in-action/broken-internal-links-find-and-fix-navigation-issues.md)
 :::
@@ -59,7 +59,7 @@ Vínculos internos rotos: Buscar y corregir problemas de navegación
 
 Vínculos rotos: Revisar y dirigir las conexiones perdidas
 
-**Próximamente.** Explique los vínculos secundarios rotos, por qué importan y cómo revisar las acciones que recomienda Adobe Sites Optimizer.
+Explique los vínculos secundarios rotos, por qué importan y cómo revisar las acciones que recomienda Adobe Sites Optimizer.
 
 [Próximamente](aso-in-action/broken-backlinks-review-and-address-lost-connections.md)
 :::
@@ -68,7 +68,7 @@ Vínculos rotos: Revisar y dirigir las conexiones perdidas
 
 Texto alternativo de la imagen: revise y mejore sus descripciones
 
-**Próximamente.** Explique el propósito del texto alternativo y demuestre cómo revisar las sugerencias para obtener descripciones de imágenes más útiles.
+Explique el propósito del texto alternativo y demuestre cómo revisar las sugerencias para obtener descripciones de imágenes más útiles.
 
 [Próximamente](aso-in-action/image-alt-text-review-and-improve-your-descriptions.md)
 :::
@@ -86,7 +86,7 @@ Explique la función de los encabezados H1 y las metaetiquetas y, a continuació
 
 Actualización del contenido: revise y actualice el contenido
 
-**Próximamente.** Explique por qué el contenido queda obsoleto y cómo Adobe Sites Optimizer puede ayudar a los clientes a identificar las páginas que pueden necesitar atención.
+Explique por qué el contenido queda obsoleto y cómo Adobe Sites Optimizer puede ayudar a los clientes a identificar las páginas que pueden necesitar atención.
 
 [Próximamente](aso-in-action/content-freshness-review-and-refresh-your-content.md)
 :::
