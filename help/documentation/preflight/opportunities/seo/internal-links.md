@@ -5,9 +5,9 @@ badgePreflightSEO: label="Comprobación preliminar - SEO" type="Caution" url="..
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '1043'
+source-wordcount: '1406'
 ht-degree: 0%
 ---
 # Comprobación preliminar - Auditoría de vínculos internos
@@ -30,6 +30,17 @@ La auditoría informa de una oportunidad para cada vínculo interno que tiene un
 
 Un vínculo que se resuelve correctamente no se marca, aunque tenga varias redirecciones en camino. Tampoco lo es un vínculo que redirija a un sitio diferente, ya que ya no es un vínculo interno.
 
+## Qué vínculos se comprueban
+
+Un vínculo es interno cuando su host es el host de la página que está editando. El host es el nombre de dominio más cualquier puerto no estándar. Los vínculos a cualquier otro host, incluido un subdominio del sitio, son externos. La auditoría [Vínculos externos](./external-links.md) los comprueba en su lugar.
+
+Cuando edita una página en una instancia de autor, un vínculo con una dirección URL completa del sitio publicado, como `https://www.example.com/en/page.html`, tiene un host diferente. La auditoría de vínculos externos lo comprueba.
+
+La auditoría omite dos tipos de vínculos:
+
+* Vínculos de navegación del sitio, a menos que los incluya. Ver [Incluir vínculos de navegación del sitio](#include-site-navigation-links).
+* Vínculos que coinciden con una entrada de **direcciones URL que se deben omitir**. Ver [Omitir direcciones URL específicas](#ignore-specific-urls).
+
 ## Comprobación de los vínculos
 
 La auditoría comprueba los vínculos de la sesión de creación para que los vea como ha iniciado sesión para verlos. Una página que solo existe en la instancia de autor se resuelve correctamente en lugar de parecer rota. Dado que el sitio se está ejecutando y usted ha iniciado sesión, un error como `Status 403` o `Status 500` indica un problema con la página vinculada.
@@ -48,11 +59,11 @@ Un vínculo se cuenta como navegación si el vínculo en sí o cualquier anteces
 
 Para incluir vínculos de navegación en la siguiente ejecución de auditoría:
 
-1. Antes de iniciar una auditoría o después de que finalice una ejecución, abre **Configuración** (el icono del engranaje) en el encabezado de Comprobaciones. Si el icono del engranaje no está visible, abra **Más acciones** (**...**) y seleccione **Configuración**.
-1. Seleccione **Mostrar vínculos de navegación del sitio**.
-1. Seleccione **Analizar página** para iniciar una ejecución o **Volver a analizar** si los resultados ya se muestran.
+1. Antes de iniciar una auditoría o después de que finalice una ejecución, abra **Opciones** (el icono de los controles deslizantes) en el encabezado de Comprobaciones. Si el icono de los controles deslizantes no está visible, abra **Más acciones** (**...**) y seleccione **Opciones**.
+1. Select **Mostrar vínculos de navegación del sitio**.
+1. Select **Analice la página** para iniciar una ejecución o **Vuelva a analizar** si ya se muestran los resultados.
 
-![Menú de configuración de comprobaciones con la opción Mostrar vínculos de navegación del sitio](./assets/internal-links/settings-menu.png){align="center"}
+![Menú de opciones de comprobación preliminar con la opción Mostrar vínculos de navegación del sitio](./assets/internal-links/options-menu.png){align="center"}
 
 **Mostrar vínculos de navegación del sitio** controla qué vínculos comprueba la auditoría, no solo qué resultados muestra.
 
@@ -61,6 +72,23 @@ Cambiar la configuración no inicia una auditoría ni cambia los resultados que 
 La comprobación preliminar guarda la configuración en el explorador y la conserva después de cerrar la sesión. Las pestañas del mismo sitio comparten la configuración. Para volver a omitir los vínculos de navegación, borre **Mostrar vínculos de navegación del sitio** antes de la siguiente ejecución.
 
 La configuración no está disponible mientras se estén ejecutando auditorías.
+
+## Ignorar direcciones URL específicas
+
+Algunos vínculos funcionan, pero la auditoría informa de ellos de todos modos. Por ejemplo, un vínculo con un fragmento que administra JavaScript, como una ruta en una aplicación de una sola página, se puede registrar como **Fragmento que falta**. Para dejar de informar sobre estos vínculos, agréguelos a **direcciones URL que se omitirán** en la [configuración de auditoría de comprobaciones](../../audit-settings.md#internal-links-urls-to-ignore). La auditoría no comprueba, cuenta ni informa de ningún vínculo que coincida con una entrada.
+
+Puede establecer **direcciones URL para que se ignoren** en un sitio o en toda la organización si tiene permiso. En resumen:
+
+* Introduzca la ruta a la que está vinculada la página. En un sitio de AEM, esa es la ruta de contenido, por ejemplo `/content/site/en/page.html`. En un sitio de Universal Editor con Edge Delivery Services, es la ruta de acceso del sitio, por ejemplo `/en/page`.
+* La coincidencia es exacta y distingue entre mayúsculas y minúsculas. No se admiten caracteres comodín.
+* Se omiten la cadena de consulta y la barra diagonal.
+* Una entrada sin fragmento ignora todos los vínculos a esa página. Una entrada con un fragmento, como `/page#pricing`, ignora solamente los vínculos con exactamente ese fragmento.
+
+La auditoría de vínculos internos comprueba solo los vínculos al host de la página que está editando. Para dejar de comprobar los vínculos a otro sitio, agregue su dominio a **Dominios que se omitirán** para la auditoría de [Vínculos externos](./external-links.md).
+
+Para ver todas las reglas, vea [Vínculos internos: direcciones URL que se deben omitir](../../audit-settings.md#internal-links-urls-to-ignore). La configuración se aplica a la siguiente ejecución de comprobación preliminar.
+
+Para abrir esta configuración en Comprobación preliminar, seleccione **Configuración de vínculos internos** (el icono del engranaje) al final del título de la auditoría en la página de detalles. Se abren en una nueva pestaña del explorador.
 
 ## Filtrado de los resultados
 
@@ -74,9 +102,9 @@ En la página de detalles, use el filtro que se encuentra junto al encabezado **
 
 Un vínculo `http://` no seguro cuya versión `https://` está dañada tiene dos oportunidades en la misma tarjeta. **Roto** solo muestra la oportunidad de vínculo roto y **Necesita verificación** solo muestra la oportunidad de vínculo no seguro. Para obtener más información, consulte [Instancias de filtro](../../audit-results.md#filter-instances).
 
-## Limitaciones conocidas
+## Dónde se ejecuta la auditoría
 
-La auditoría se ejecuta en el Editor de páginas de AEM Sites, en Adobe Managed Services (AMS) y en la creación basada en documentos a través de Sidekick. Actualmente no está disponible en el editor universal.
+La auditoría se ejecuta en el Editor de páginas de AEM Sites, en el Editor universal, en Adobe Managed Services (AMS) y en la creación basada en documentos a través de Sidekick.
 
 ## Cómo resolver
 

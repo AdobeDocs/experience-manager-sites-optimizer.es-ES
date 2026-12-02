@@ -8,10 +8,10 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: c372679073253df686a77daccb6cb548622181f5
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '749'
-ht-degree: 100%
+source-wordcount: '796'
+ht-degree: 94%
 ---
 # Configuración de Sites Optimizer
 
@@ -153,4 +153,8 @@ Haga clic en **Validar conexión** para confirmar el acceso y, a continuación, 
 4. Desmarque **Notificar a las personas** y haga clic en **Compartir**.
 
 Una vez completado el uso compartido, haga clic en **Validar conexión** en el cuadro de diálogo y, a continuación, haga clic en **Guardar**.
+
+## Configuración de comprobación preliminar
+
+La tarjeta **Configuración de comprobaciones** abre la configuración de las auditorías de comprobaciones, como los vínculos que se van a omitir. Select **Administrar configuración** para abrirlos. Puede cambiar la configuración de un sitio o de toda la organización si tiene permiso. Para obtener más información, consulte [Configuración de auditoría de comprobaciones](./preflight/audit-settings.md).
 

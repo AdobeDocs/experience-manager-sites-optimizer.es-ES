@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 99cab67b45300bb89cec79e714761e67e19bc2dc
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '1708'
+source-wordcount: '1713'
 ht-degree: 1%
 ---
 # Administrar permisos de usuario
@@ -71,7 +71,7 @@ Cada capacidad controla un tipo de acción. Son independientes; por ejemplo, se 
 | Ver | Vea los datos del sitio (oportunidades, sugerencias, correcciones, informes y configuración) sin cambiar nada. | Cualquier cambio. |
 | Editar | Cree y cambie oportunidades y sugerencias (qué debería cambiar). | Publicar cambios, cambiar la configuración o administrar usuarios. |
 | Implementación | Publique las correcciones en directo en el sitio y deshágalas. | Administración de usuarios. |
-| Configuración | Cambie la configuración y las conexiones del sitio. | Publicar correcciones o administrar usuarios. |
+| Configuración | Cambie la configuración y las conexiones del sitio, incluida su [configuración de auditoría de comprobaciones](./preflight/audit-settings.md). | Publicar correcciones o administrar usuarios. |
 | Administrar usuarios | Conceder o revocar el acceso de otros miembros al sitio. | Administración de un sitio al que la persona no tiene acceso. |
 
 >[!NOTE]
@@ -110,7 +110,7 @@ Un miembro es una persona o un grupo de usuarios.
 
 1. Abra la ficha **Permisos** (el icono de candado en el panel de navegación izquierdo) y seleccione el sitio.
 1. Haga clic en **Agregar miembros**.
-1. En **Personas y grupos**, busque personas por nombre o correo electrónico, o grupos de usuarios por nombre. Seleccionar una o más personas o grupos: los grupos se marcan con la etiqueta **Grupo**.
+1. En **Personas y grupos**, busque personas por nombre o correo electrónico, o grupos de usuarios por nombre. Select para una o más personas o grupos: los grupos se marcan con la etiqueta **Group**.
 1. Elija **los tipos de oportunidad** a los que se aplica el acceso (o **Todos**) y, a continuación, seleccione las capacidades que desea conceder.
 1. Haga clic en **Agregar**.
 

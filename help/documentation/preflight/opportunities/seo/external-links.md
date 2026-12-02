@@ -5,9 +5,9 @@ badgePreflightSEO: label="Comprobación preliminar - SEO" type="Caution" url="..
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '1117'
+source-wordcount: '1256'
 ht-degree: 0%
 ---
 # Comprobación preliminar - Auditoría de vínculos externos
@@ -48,11 +48,19 @@ Un vínculo puede ser inseguro y roto, o inseguro y no verificado, en cuyo caso 
 
 ## Qué vínculos se comprueban
 
-Se comprueban todos los vínculos externos de la página. Un vínculo externo es cualquier vínculo cuyo host difiere de la página que está editando. El host es el nombre de dominio más cualquier puerto no estándar, como `:8443`. Los subdominios se cuentan como hosts diferentes, por lo que `blog.example.com` y `example.com` son externos a `www.example.com`. Los vínculos al mismo host, incluidos `http://` vínculos a su propio sitio, están cubiertos por la auditoría [Vínculos internos](./internal-links.md). Los vínculos en la exploración del sitio siempre se incluyen, ya que la opción **Mostrar vínculos de exploración del sitio** sólo se aplica a la auditoría de vínculos internos. Se omiten vínculos como `mailto:`, `tel:` y `javascript:`.
+Se comprueban todos los vínculos externos de la página, excepto los vínculos a un dominio de [Dominios que se van a omitir](#ignore-specific-domains). Un vínculo externo es cualquier vínculo cuyo host difiere de la página que está editando. El host es el nombre de dominio más cualquier puerto no estándar, como `:8443`. Los subdominios se cuentan como hosts diferentes, por lo que `blog.example.com` y `example.com` son externos a `www.example.com`. Los vínculos al mismo host, incluidos `http://` vínculos a su propio sitio, están cubiertos por la auditoría [Vínculos internos](./internal-links.md). Los vínculos en la exploración del sitio siempre se incluyen, ya que la opción **Mostrar vínculos de exploración del sitio** sólo se aplica a la auditoría de vínculos internos. Se omiten vínculos como `mailto:`, `tel:` y `javascript:`.
 
 Se informa de cada vínculo una vez, incluso si aparece varias veces en la página o con diferentes anclajes, como `#pricing` y `#features`. La oportunidad resalta el primer lugar en el que aparece el vínculo.
 
 Los vínculos que el verificador de vínculos de AEM ya ha marcado como no válidos se incluyen en la auditoría, aunque el editor elimine el vínculo en el que se puede hacer clic de la página. Se vuelven a comprobar en lugar de tener confianza, por lo que no se informa de ningún vínculo que haya comenzado a funcionar.
+
+## Ignorar dominios específicos
+
+Para dejar de comprobar los vínculos a un dominio, agregue el dominio a **Dominios que se omitirán** en la [configuración de auditoría de comprobaciones](../../audit-settings.md#external-links-domains-to-ignore). Los vínculos a un dominio omitido y a sus subdominios no se comprueban y no se informa de ellos. Por ejemplo, `example.com` también ignora `www.example.com` y `blog.example.com`.
+
+Puede establecer **dominios para que se ignoren** en un sitio o en toda la organización si tiene permiso. Escriba solo un nombre de dominio, como `example.com`, sin `https://`, una ruta de acceso, un puerto, espacios o caracteres comodín. Escriba un nombre de dominio internacionalizado en su formulario `xn--` (punycode). Cada lista puede tener hasta 200 dominios. La configuración se aplica a la siguiente ejecución de comprobación preliminar.
+
+Para abrir esta configuración en Comprobación preliminar, seleccione **Configuración de vínculos externos** (el icono del engranaje) al final del título de la auditoría en la página de detalles. Se abren en una nueva pestaña del explorador.
 
 ## Filtrado de los resultados
 
@@ -70,7 +78,7 @@ Si un vínculo tiene más de una oportunidad, como un vínculo no seguro que tam
 
 * **Direcciones privadas:** los vínculos a direcciones de red privadas o internas, como un sitio de intranet, no se comprueban y no se notifican.
 * **Límites de tiempo:** cada vínculo tiene su propio límite de tiempo, por lo que un sitio lento no impide que se comprueben otros vínculos. Cada vínculo de la página obtiene un resultado. Un vínculo que no responde a tiempo, incluso después de un reintento, aparece como **Vínculo no verificado** en lugar de roto.
-* **Dominios excluidos:** la configuración de su sitio puede excluir dominios específicos de la comprobación. Los vínculos a un dominio excluido o a cualquiera de sus subdominios no se comprueban y no se informa de ellos.
+* **Dominios excluidos:** los vínculos a un dominio de **Dominios que se van a omitir** o a cualquiera de sus subdominios no se comprueban y no se informa de ellos. Ver [Omitir dominios específicos](#ignore-specific-domains).
 * **Vista del lado del servidor:** La comprobación preliminar comprueba los vínculos externos desde los servidores de Adobe en lugar de hacerlo desde el explorador. Un sitio que se comporta de forma diferente en función de la ubicación, el inicio de sesión o la detección de bots puede devolver un resultado diferente al que ve en el explorador. Estos vínculos generalmente se registran como **Vínculo no verificado** en lugar de estar roto.
 
 ## Cómo resolver

@@ -5,9 +5,9 @@ badgePreflightSEO: label="Comprobación preliminar - SEO" type="Caution" url="./
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '206'
+source-wordcount: '228'
 ht-degree: 0%
 ---
 # Comprobaciones: auditorías SEO
@@ -16,7 +16,7 @@ ht-degree: 0%
 
 La categoría **SEO** de Comprobación preliminar agrupa las auditorías que evalúan la optimización de una página para los motores de búsqueda. Al ejecutar una auditoría de comprobaciones, estas auditorías evalúan los metadatos de la página, la estructura de encabezados, los vínculos y el contenido, así como las oportunidades de superficie que puede revisar y resolver antes de publicar.
 
-En el panel de resultados, expanda la categoría **SEO** para ver cada auditoría, si se realizó correctamente y la cantidad de oportunidades que encontró. Seleccione una auditoría para abrir su página de detalles y pasar por las oportunidades. Para aprender a interpretar los resultados y resolver las oportunidades, vea [Resultados de auditoría en comprobaciones](../audit-results.md).
+En el panel de resultados, expanda la categoría **SEO** para ver cada auditoría, si se realizó correctamente y la cantidad de oportunidades que encontró. Select realiza una auditoría para abrir su página de detalles y aprovechar las oportunidades. Para aprender a interpretar los resultados y resolver las oportunidades, vea [Resultados de auditoría en comprobaciones](../audit-results.md).
 
 La categoría SEO incluye las siguientes auditorías:
 
@@ -27,3 +27,5 @@ La categoría SEO incluye las siguientes auditorías:
 * [Canónico](./seo/canonical.md): revisa el vínculo canónico de la página.
 * [Tamaño del cuerpo](./seo/body-size.md): revisa la cantidad de contenido del cuerpo en la página.
 * [Lorem ipsum](./seo/lorem-ipsum.md): detecta el texto de marcador de posición que queda en el contenido.
+
+Algunas de estas auditorías tienen configuraciones que se pueden cambiar para el sitio, como vínculos que se van a omitir. Consulte [Configuración de auditoría de comprobaciones](../audit-settings.md).

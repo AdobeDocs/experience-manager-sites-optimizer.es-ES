@@ -4,10 +4,10 @@ description: Obtenga información sobre cómo interpretar los resultados de la a
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: b17260f7dbb82fd26120fd90c1d21a22d33949b1
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '1703'
-ht-degree: 0%
+source-wordcount: '1849'
+ht-degree: 1%
 ---
 
 # Resultados de la auditoría en Preflight
@@ -18,11 +18,15 @@ Cuando se completan las auditorías, la comprobación preliminar muestra sus res
 
 La barra de herramientas situada en la parte superior del panel de resultados proporciona acciones para la ejecución actual:
 
-* **Volver a analizar**: inicia una nueva ejecución de auditoría en la página actual. Volver a analizar siempre descarta los resultados mostrados y ejecuta cada auditoría de nuevo, por lo que debe utilizarlo siempre que desee resultados nuevos; por ejemplo, después de editar la página. Seleccione **Volver a analizar** en la barra de herramientas.
+* **Volver a analizar**: inicia una nueva ejecución de auditoría en la página actual. Volver a analizar siempre descarta los resultados mostrados y ejecuta cada auditoría de nuevo, por lo que debe utilizarlo siempre que desee resultados nuevos; por ejemplo, después de editar la página. Select **Volver a analizar** en la barra de herramientas.
 * **Exportar** - Descargue la ejecución actual como un archivo **CSV** (compatible con la hoja de cálculo) o **PDF** (un documento con formato). Según el entorno, seleccione **Exportar** en la barra de herramientas o en **Más acciones** (**...**) menú.
-* **Configuración** - Usa **Mostrar vínculos de navegación del sitio** para incluir vínculos de navegación del sitio (actualmente solo vínculos internos). Seleccione el icono del engranaje o abra **Más acciones** (**...**) y seleccione **Configuración**. La configuración está disponible antes o después de que finalice una ejecución, pero no mientras se están ejecutando auditorías o en el Editor universal. Ver [Incluir vínculos de navegación del sitio](./opportunities/seo/internal-links.md#include-site-navigation-links).
+* **Opciones** - Use **Mostrar vínculos de navegación del sitio** para incluir vínculos de navegación del sitio (actualmente solo vínculos internos). Select **Opciones** (el icono de los controles deslizantes) o abrir **Más acciones** (**...**) y seleccione **Opciones**. Las opciones están disponibles antes o después de que finalice una ejecución, pero no mientras se están ejecutando las auditorías. Ver [Incluir vínculos de navegación del sitio](./opportunities/seo/internal-links.md#include-site-navigation-links).
+* **Configuración** - Abre la [configuración de auditoría de comprobaciones](./audit-settings.md) del sitio, como los vínculos que se van a omitir, en AEM Sites Optimizer en una nueva pestaña del explorador. A diferencia de **Opciones**, esta configuración se aplica a todos los usuarios que ejecutan comprobaciones en el sitio. **Configuración** de Select (el icono del engranaje) o abrir **Más acciones** (**...**) y seleccione **Configuración**.
+* **Ayuda** - Abra la documentación de comprobaciones en una nueva pestaña del explorador. Select **Ayuda** (el icono del signo de interrogación) o abrir **Más acciones** (**...**) y seleccione **Ayuda**. La ayuda también está disponible mientras se ejecutan las auditorías.
 
-Si cambia una configuración después de una ejecución, un punto en **Volver a analizar** y la etiqueta **Volver a analizar para aplicar la nueva configuración** indican que los resultados mostrados usaron una configuración diferente. Seleccione **Volver a analizar** para aplicar la configuración guardada a una nueva ejecución.
+![Menú Más acciones del encabezado de Comprobaciones, con Exportar, Opciones, Configuración y Ayuda](./assets/audit-results/more-actions-menu.png){align="center"}
+
+Si cambia una configuración después de una ejecución, un punto en **Volver a analizar** y la etiqueta **Volver a analizar para aplicar la nueva configuración** indican que los resultados mostrados usaron una configuración diferente. Select **Volver a analizar** para aplicar la configuración guardada a una nueva ejecución.
 
 Al exportar, también puede elegir qué incluir:
 
@@ -33,7 +37,7 @@ Las auditorías que no se pudieron completar siempre se incluyen, independientem
 
 >[!NOTE]
 >
->Las exportaciones de PDF siempre se generan en inglés, independientemente del idioma de la interfaz. Las exportaciones de CSV siguen el idioma de la interfaz lo más fielmente posible.
+>Las exportaciones de CSV y PDF utilizan el idioma de la interfaz. El texto de la página, como el texto del elemento y las direcciones URL, no se traduce. Algunos detalles de la auditoría solo están disponibles en inglés.
 
 ## Medidor de resultados
 
@@ -49,7 +53,7 @@ Mientras se siguen ejecutando las auditorías, el panel muestra **Analizando pá
 
 Los grupos de comprobaciones relacionaron auditorías en categorías como **SEO** y **Accesibilidad**. Cada categoría aparece como una tarjeta que muestra el número de oportunidades encontradas o indica que todas sus auditorías pasaron sin oportunidades.
 
-Expanda una categoría para ver sus auditorías individuales. Cada auditoría muestra si se aprobaron o encontraron oportunidades, una breve descripción y un recuento de las oportunidades encontradas. Seleccione una auditoría que haya encontrado oportunidades para abrir su página de detalles.
+Expanda una categoría para ver sus auditorías individuales. Cada auditoría muestra si se aprobaron o encontraron oportunidades, una breve descripción y un recuento de las oportunidades encontradas. Select realizó una auditoría que encontró oportunidades para abrir su página de detalles.
 
 Una categoría puede mostrar resultados mientras se siguen ejecutando algunas de sus auditorías. Su estado indica, por ejemplo, **3/3 auditorías realizadas hasta el momento**. Este recuento incluye solo las auditorías que han devuelto resultados, de modo que puede cambiar a medida que llegan más resultados. Expanda la categoría para ver qué auditorías se siguen ejecutando. Una categoría sin oportunidades muestra su marca de verificación de borrado solo después de que finalice su trabajo pendiente.
 
@@ -68,11 +72,13 @@ Para obtener la lista completa de categorías de auditoría y las auditorías de
 
 La página de detalles muestra las oportunidades que encontró la auditoría seleccionada. Cuando el mismo problema se produce en más de un lugar, cada ocurrencia se denomina instancia. Utilice el navegador (**Instancia anterior** y **Instancia siguiente**) para avanzar por ellos; muestra su posición, por ejemplo *1 de 5 instancias encontradas*. Para volver al panel de resultados, seleccione la flecha hacia atrás junto al título de la auditoría; el panel se vuelve a abrir con la categoría de la auditoría expandida.
 
+En las páginas de detalles **Vínculos internos** y **Vínculos externos**, un icono con forma de engranaje al final del título de la auditoría abre la [configuración](./audit-settings.md) de la auditoría en AEM Sites Optimizer, en una nueva pestaña del explorador. Su información de objeto nombra la auditoría, por ejemplo **Configuración de vínculos internos**.
+
 Para las auditorías que identifican una dirección URL específica en la página, la sección **Element** aparece en la parte superior de la tarjeta para presentar el elemento, y el resto de la oportunidad aparece debajo de ella en su propia sección.
 
 Cuando más de una oportunidad afecta al mismo elemento (por ejemplo, varios problemas con el mismo vínculo), la comprobación preliminar los muestra juntos en una tarjeta, cada uno en su propia sección titulada con su número de instancia, como **Instancia 3**. A continuación, el navegador muestra un rango en lugar de una sola posición, por ejemplo *3-5 de 12 instancias encontradas*.
 
-![Página de detalles de la auditoría de vínculos internos que muestra el filtro de instancia, una oportunidad y la sección de la dirección URL actual](./assets/audit-results/audit-detail.png){align="center"}
+![Página de detalles de la auditoría de vínculos internos que muestra el icono de engranaje de configuración de vínculos internos, el filtro de instancia, una oportunidad y la sección de dirección URL actual](./assets/audit-results/audit-detail.png){align="center"}
 
 Cada oportunidad incluye:
 
@@ -83,12 +89,12 @@ Cada oportunidad incluye:
   * **Elemento: Selector**: el selector CSS del elemento, cuando no hay texto o imagen disponible.
 
   Para copiar, pase el ratón sobre la sección o céntrese en ella. **Elemento: Texto** muestra **Más acciones** (**...**) menú con **Copiar texto** y **Selector de copia**. **Elemento: Imagen** y **Elemento: Selector** muestran un icono de copia que copia el selector CSS. Cuando la copia se realiza correctamente, aparece un mensaje de confirmación.
-* Para las oportunidades de **Vínculos internos** y **Canónicos**, una sección de **URL actual** que muestra la URL involucrada. Seleccione **Copiar URL** para copiarla, o **Abrir en ficha nueva** para abrirla.
+* Para las oportunidades de **Vínculos internos** y **Canónicos**, una sección de **URL actual** que muestra la URL involucrada. **Copie la URL** de Select para copiarla, o **ábrala en una pestaña nueva** para abrirla.
 * Una sección **Sugerencia** con una corrección recomendada. Cuando AI genera la sugerencia, se marca como una sugerencia generada por IA y puede incluir una breve justificación que explique la corrección sugerida.
 
 ### Filtrar instancias
 
-Algunas auditorías proporcionan un filtro que centra la página de detalles en las instancias que desea revisar. Cuando una auditoría proporciona uno, aparece un icono de filtro junto al encabezado **Instancias**. Seleccione el icono y, a continuación, elija una opción. La página de cada auditoría describe sus opciones de filtro.
+Algunas auditorías proporcionan un filtro que centra la página de detalles en las instancias que desea revisar. Cuando una auditoría proporciona uno, aparece un icono de filtro junto al encabezado **Instancias**. Select el icono y, a continuación, elija una opción. La página de cada auditoría describe sus opciones de filtro.
 
 Al seleccionar una opción distinta de la predeterminada, su nombre aparece junto al icono de filtro y el navegador solo recorre las instancias coincidentes. Si ninguna coincide, la comprobación preliminar muestra **Ninguna instancia coincide con este filtro.** Cuando una tarjeta muestra más de una oportunidad para el mismo elemento, el filtro puede ocultar algunas de ellas.
 
@@ -101,8 +107,8 @@ Una vez completadas las auditorías, puede localizar y comprender rápidamente u
 La comprobación preliminar resalta el elemento afectado en el contexto, conectando el resultado del panel con su ubicación en el contenido. En el editor universal, la comprobación preliminar utiliza el esquema de selección del editor. En otros entornos de creación, el resaltado utiliza anillos de contorno contrastantes para permanecer visible contra el fondo de la página.
 
 1. Abra el panel Comprobaciones en el contexto de la página que desea auditar y seleccione **Analizar página** para ejecutar las auditorías.
-1. Seleccione una auditoría en el panel de resultados y, a continuación, seleccione una oportunidad para revisarla.
-1. Seleccione **Resaltar en la página**. La vista previa se desplaza automáticamente al área relevante y resalta el elemento correspondiente, para que pueda identificar y optimizar fácilmente la oportunidad en contexto. Vuelva a seleccionar **Resaltar en la página** para quitar el resaltado sin dejar la oportunidad.
+1. Select realiza una auditoría desde el panel de resultados y, a continuación, selecciona una oportunidad para revisarla.
+1. Select **Resaltar en la página**. La vista previa se desplaza automáticamente al área relevante y resalta el elemento correspondiente, para que pueda identificar y optimizar fácilmente la oportunidad en contexto. Volver a **resaltar en la página** de Select para quitar el resaltado sin dejar la oportunidad.
 
 Resaltar no es posible para cada oportunidad; por ejemplo, cuando una oportunidad no está vinculada a un elemento específico, el elemento está oculto o ya no está en la página. En estos casos, el botón **Resaltar en la página** aparece atenuado; pase el ratón sobre él para ver el motivo.
 
