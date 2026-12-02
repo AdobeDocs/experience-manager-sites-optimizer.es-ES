@@ -5,15 +5,19 @@ badgePreflightAccessibility: label="Comprobación preliminar - Accesibilidad" ty
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: a5675957ff4ff7d7097d4c301c991a529fb43010
 workflow-type: tm+mt
-source-wordcount: '198'
-ht-degree: 0%
+source-wordcount: '190'
+ht-degree: 30%
 ---
 # Comprobación preliminar - Auditorías de accesibilidad
 
-![Auditorías de accesibilidad en el panel de resultados de comprobaciones](./assets/accessibility/hero.png){align="center"}
+![Auditorías de categoría de accesibilidad en el panel de resultados de comprobaciones](./assets/accessibility/hero.png){align="center"}
 
-La auditoría **Accesibilidad** en Comprobación preliminar evalúa su página con respecto a las Directrices de accesibilidad del contenido web (WCAG) para garantizar que todos, incluidas las personas con discapacidades, puedan usar la página. Al ejecutar una auditoría de comprobaciones, se evalúa la página en relación con estos estándares de accesibilidad y se agrupan los problemas que se encuentran en oportunidades que se pueden revisar y resolver antes de la publicación. Para obtener más información acerca de las comprobaciones de accesibilidad y las directrices que cubren, consulte [Problemas de accesibilidad](/help/documentation/opportunities/accessibility-issues.md).
+La categoría **Accesibilidad** de Comprobaciones agrupa oportunidades que comprueban si su página se ajusta a las necesidades de las personas con discapacidades y si siguen las [Directrices de accesibilidad al contenido web (WCAG)](https://www.w3.org/TR/WCAG21/). Al evaluar la conformidad de su página con WCAG, ayudará a crear una experiencia en línea inclusiva. A su vez, permite a las personas con deficiencias visuales, auditivas, cognitivas y motoras navegar por el contenido, interactuar con él y beneficiarse de él. Esta funcionalidad no solo es esencial por razones éticas, sino que también promueve el cumplimiento de los requisitos legales, mejora la optimización de los motores de búsqueda y puede aumentar el alcance de su público, mejorando tanto la experiencia del usuario como el rendimiento empresarial.
 
-En el panel de resultados, expanda la categoría **Accesibilidad** para ver si la auditoría se realizó correctamente y la cantidad de oportunidades que encontró. Seleccione la auditoría para abrir su página de detalles y pasar por las oportunidades. Cada oportunidad describe el problema de accesibilidad, la regla WCAG y el nivel de conformidad relacionados, junto con el elemento afectado en la página. Cuando el elemento tiene texto legible, la comprobación preliminar muestra ese texto para que pueda reconocer el elemento con mayor facilidad; de lo contrario, muestra el selector CSS del elemento. Para aprender a interpretar los resultados y resolver las oportunidades, vea [Resultados de auditoría en comprobaciones](../audit-results.md).
+En el panel de resultados, expanda la categoría **Accesibilidad** para ver las auditorías, si se superaron y la cantidad de oportunidades que encontró. Para aprender a interpretar los resultados y resolver las oportunidades, vea [Resultados de auditoría en comprobaciones](../audit-results.md).
+
+La categoría Accesibilidad incluye la siguiente auditoría:
+
+* [Texto alternativo](./accessibility/alt-text.md): revisa texto alternativo para imágenes de la página.
