@@ -8,7 +8,7 @@ duration: 421
 last-substantial-update: 2026-12-01
 jira: KT-23323
 hide: true
-source-git-commit: fe9e480690b875a6deda9604f1d90850fd3c37a1
+source-git-commit: e89479c4c41b14c5a76a3de855a1a2d788064805
 workflow-type: tm+mt
 source-wordcount: '1764'
 ht-degree: 0%
@@ -23,7 +23,7 @@ Vea la lección y, a continuación, utilice el artículo siguiente para revisar 
 
 La oportunidad **Etiquetas H1 y Meta** de Adobe Sites Optimizer sugiere mejoras en el encabezado principal de una página, en la etiqueta de título y en la metadescripción. Reúne investigación de palabras clave, selección de páginas y comprobaciones de la redacción propuesta para que pueda revisar las recomendaciones en lugar de redactar cada cambio desde cero. Usted decide qué cambios editar o aprobar. La actualización del origen de contenido y la publicación de la página activa son pasos independientes.
 
-Para obtener orientación sobre productos públicos relacionados, consulte la [oportunidad de metadatos no válida o que falta](https://experienceleague.adobe.com/es/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata).
+Para obtener orientación sobre productos públicos relacionados, consulte la [oportunidad de metadatos no válida o que falta](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata).
 
 Este artículo sigue el flujo de trabajo mostrado en el vídeo de Adobe Sites Optimizer University adjunto.
 
@@ -77,7 +77,7 @@ La lección explica cómo Adobe Sites Optimizer utiliza los datos de búsqueda y
 
 Para cada grupo relevante, el sistema selecciona una página apta para la segmentación óptima. Esto ayuda a evitar que varias páginas compitan por la misma intención de búsqueda. Si no hay suficiente información para establecer una coincidencia adecuada, se puede aplazar una recomendación.
 
-![Diagrama de concepto del proceso de coincidencia de la lección. Los datos de palabras clave y búsqueda de Semrush informan a grupos de consultas con intenciones similares. Un grupo relevante coincide con una página elegible que se ajusta mejor. Las recomendaciones se evalúan por separado para su H1, etiqueta de título y metadescripción, por lo que no todas las etiquetas necesitan un cambio. Una recomendación se puede diferir si no hay suficiente información para una coincidencia adecuada.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png)
+![Diagrama de concepto del proceso de coincidencia de la lección. Los datos de palabras clave y búsqueda de Semrush informan a grupos de consultas con intenciones similares. Un grupo relevante coincide con una página elegible que se ajusta mejor. Las recomendaciones se evalúan por separado para su H1, etiqueta de título y metadescripción, por lo que no todas las etiquetas necesitan un cambio. Una recomendación se puede diferir si no hay suficiente información para una coincidencia adecuada.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png){width="66%" align="center"}
 
 *La lección vincula la intención de búsqueda con una página adecuada y, a continuación, evalúa las recomendaciones de cada etiqueta por separado.*
 
@@ -95,13 +95,13 @@ El tutorial utiliza Frescopa Coffee con datos de ejemplo preparados. Los resulta
 
 1. **Comparar datos existentes y recomendaciones.** Compruebe que el texto propuesto refleje el asunto, los productos y las reclamaciones de la página. Una coincidencia de palabra clave solo es útil cuando se ajusta al contenido.
 
-   ![La tabla Corregir metaetiquetas compara los valores existentes y recomendados para H1, Título de Meta y Descripción de Meta.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png)
+   ![La tabla Corregir metaetiquetas compara los valores existentes y recomendados para H1, Título de Meta y Descripción de Meta.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png){align="center"}
 
    *Compare la redacción existente con cada recomendación. Frescopa Coffee preparó datos de ejemplo, capturados a las 05:43 en el vídeo.*
 
 1. **Razones de IA de vista abierta.** Lea la explicación junto con la propia página. La lógica apoya la decisión; no sustituye la verificación de los hechos.
 
-   ![La ventana emergente de justificación de IA explica cómo el título propuesto hace que el café y las cápsulas de café empaquetados de la página sean más explícitos al conservar el nombre Frescopa.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png)
+   ![La ventana emergente de justificación de IA explica cómo el título propuesto hace que el café y las cápsulas de café empaquetados de la página sean más explícitos al conservar el nombre Frescopa.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png){align="center"}
 
    *Lea el razonamiento de IA junto con la página antes de aceptar la redacción. Datos de ejemplo preparados, capturados a las 06:01.*
 
@@ -109,7 +109,7 @@ El tutorial utiliza Frescopa Coffee con datos de ejemplo preparados. Los resulta
 
 1. **Elija la acción de finalización adecuada.** Use **Marcar como implementado** solo para registrar un cambio completado en otra parte. Para aplicar filas aprobadas a través de una conexión admitida, el flujo de trabajo mostrado utiliza **Implementar en autor**.
 
-   ![Se han seleccionado tres filas de recomendación y el botón Implementar en autor está habilitado. Un banner indica Simulación local: no hay cambios en el sitio.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png)
+   ![Se han seleccionado tres filas de recomendación y el botón Implementar en autor está habilitado. Un banner indica Simulación local: no hay cambios en el sitio.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png){align="center"}
 
    *Select revisó las filas antes de usar Implementar para crear. Simulación local con datos de ejemplo preparados, capturados a las 06:21:, no se produjeron cambios en el sitio. La actualización del origen no publica la página.*
 
@@ -137,12 +137,12 @@ Adobe Sites Optimizer reúne la detección de problemas de metadatos, la redacci
 
 ### Oportunidad de metadatos que faltan o no son válidos
 
-En la documentación de Adobe [Oportunidad de metadatos no válida o que falta](https://experienceleague.adobe.com/es/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata) se describen problemas de identificación de metadatos, generación de valores sugeridos, visualización de argumentos de IA y sugerencias de edición. El vídeo Etiquetas H1 y Meta muestra el proceso de revisión en su interfaz grabada. Compruebe los requisitos de conexión, los permisos y las instrucciones de implementación actuales para su propio sitio antes de aplicar los cambios.
+En la documentación de Adobe [Oportunidad de metadatos no válida o que falta](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata) se describen problemas de identificación de metadatos, generación de valores sugeridos, visualización de argumentos de IA y sugerencias de edición. El vídeo Etiquetas H1 y Meta muestra el proceso de revisión en su interfaz grabada. Compruebe los requisitos de conexión, los permisos y las instrucciones de implementación actuales para su propio sitio antes de aplicar los cambios.
 
 ## Documentación relacionada
 
-* [Introducción a Adobe Sites Optimizer](https://experienceleague.adobe.com/es/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [Oportunidad de metadatos que faltan o no son válidos](https://experienceleague.adobe.com/es/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+* [Introducción a Adobe Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [Oportunidad de metadatos que faltan o no son válidos](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 * [Cómo genera Google los vínculos de título](https://developers.google.com/search/docs/appearance/title-link)
 * [Cómo genera Google los fragmentos de búsqueda](https://developers.google.com/search/docs/appearance/snippet)
 
