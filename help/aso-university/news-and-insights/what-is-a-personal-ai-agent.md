@@ -17,7 +17,7 @@ ht-degree: 1%
 
 Por **Quentin Yacoub**, especialista en SEO/GEO
 
->[!VIDEO](https://video.tv.adobe.com/v/3509201/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509216/?captions=spa&learn=on&enablevpops)
 
 Un agente de IA personal es un asistente de IA que toma un objetivo de una persona y lo completa en la web para ella. Utiliza su propio explorador para buscar, hacer clic en y rellenar formularios, y sigue funcionando después de que la persona cierra la aplicación. A diferencia de un bot de chat, que lee sus páginas para responder a una pregunta, un agente opera su sitio, por lo que necesita una interfaz que pueda utilizar. Hacer que sus páginas sean accesibles es la forma más práctica de prepararse, y las mismas correcciones también ayudan a las personas.
 
