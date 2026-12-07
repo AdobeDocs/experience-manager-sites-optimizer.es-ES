@@ -145,7 +145,7 @@ AEM Sites Optimizer puede ayudarle con varios de estos pasos, desde solucionar p
 
 ### Oportunidad de problemas de accesibilidad
 
-La [oportunidad de problemas de accesibilidad](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues) encuentra problemas de accesibilidad en todo el sitio y asigna cada uno de ellos a las Directrices de accesibilidad del contenido web (WCAG). Para cada problema, muestra la guía, el impacto en los usuarios, los elementos que fallan y dónde aparecen en la página, con sugerencias generadas por IA en **Cómo solucionar el problema**. La implementación de correcciones requiere automáticamente Sites Optimizer Ultimate. De lo contrario, **Solicitar aprobación** enviará un correo electrónico al administrador del sitio de AEM con los detalles de la corrección.
+La [oportunidad de problemas de accesibilidad](https://experienceleague.adobe.com/es/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues) encuentra problemas de accesibilidad en todo el sitio y asigna cada uno de ellos a las Directrices de accesibilidad del contenido web (WCAG). Para cada problema, muestra la guía, el impacto en los usuarios, los elementos que fallan y dónde aparecen en la página, con sugerencias generadas por IA en **Cómo solucionar el problema**. La implementación de correcciones requiere automáticamente Sites Optimizer Ultimate. De lo contrario, **Solicitar aprobación** enviará un correo electrónico al administrador del sitio de AEM con los detalles de la corrección.
 
 ### Optimización de agentes personales (beta)
 
@@ -169,8 +169,8 @@ No necesariamente. Ambos valen la pena probarlos, pero ninguno de los dos está 
 
 ## Documentación relacionada {#related-documentation}
 
-* [Introducción a AEM Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [Oportunidad de problemas de accesibilidad](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
+* [Introducción a AEM Sites Optimizer](https://experienceleague.adobe.com/es/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [Oportunidad de problemas de accesibilidad](https://experienceleague.adobe.com/es/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
 * [Directrices de accesibilidad del contenido web (WCAG) 2.1](https://www.w3.org/TR/WCAG21/)
 * [Documentación para desarrolladores de OpenAI: acceso de agente](https://developers.openai.com/commerce/agent-access)
 * [Cloudflare changelog: nuevas opciones para administrar el tráfico de IA](https://developers.cloudflare.com/changelog/post/2026-07-01-ai-traffic-options/)

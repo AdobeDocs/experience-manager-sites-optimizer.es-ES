@@ -218,7 +218,7 @@ formularios, donde una herramienta ahorra a un agente personal muchos pasos y ev
 * [WebMCP explainer, W3C Web Machine Learning Community Group](https://github.com/webmachinelearning/webmcp)
 * [WebMCP, Chrome para desarrolladores](https://developer.chrome.com/docs/ai/webmcp)
 * [Herramientas del sitio, ChatGPT Learn](https://learn.chatgpt.com/docs/webmcp)
-* [Oportunidad de problemas de accesibilidad, AEM Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
+* [Oportunidad de problemas de accesibilidad, AEM Sites Optimizer](https://experienceleague.adobe.com/es/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
 
 ## Acerca del autor
 
