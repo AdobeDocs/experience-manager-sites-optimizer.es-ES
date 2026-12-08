@@ -10,9 +10,9 @@ topic_v2:
     internal-label: Metadata
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 59c097682899889aa2a5d76333f80cc58e28ff1e
+source-git-commit: d6cc75602d87ab6dd48ec623ba85b8f0cfe7da2a
 workflow-type: tm+mt
-source-wordcount: '389'
+source-wordcount: '391'
 ht-degree: 48%
 ---
 # AEM Sites Optimizer Preflight
@@ -25,7 +25,7 @@ ht-degree: 48%
 
 Las comprobaciones en AEM Sites Optimizer le ayudan a validar y optimizar las páginas antes de que se publiquen, analizando el contenido y la estructura, y mostrando oportunidades con recomendaciones procesables. Está diseñado para autores, expertos en marketing y desarrolladores que deseen garantizar que las páginas sean de alta calidad, tengan un buen rendimiento y estén listas para publicar, a la vez que se reduce el trabajo de reelaboración.
 
-Inicie la comprobación preliminar desde el entorno de creación y seleccione **Analizar página** para ejecutar sus auditorías. Una auditoría evalúa un aspecto de la página, como los metadatos o la estructura de encabezados, y realiza auditorías relacionadas con los grupos de comprobaciones en categorías como **SEO** y **Accesibilidad**. A continuación, Preflight informa del porcentaje de auditorías que se han realizado para la página, junto con las oportunidades que encuentra: las cosas específicas que puede mejorar, cada una con una recomendación procesable.
+Inicie la comprobación preliminar desde el entorno de creación y seleccione **Analizar página** para ejecutar sus auditorías. Una auditoría evalúa un aspecto de la página, como los metadatos, la estructura de encabezados o el contraste de color, y las auditorías relacionadas con los grupos de comprobaciones en categorías como **SEO** y **Accesibilidad**. A continuación, Preflight informa del porcentaje de auditorías que se han realizado para la página, junto con las oportunidades que encuentra: las cosas específicas que puede mejorar, cada una con una recomendación procesable.
 
 ## Introducción a Preflight
 
