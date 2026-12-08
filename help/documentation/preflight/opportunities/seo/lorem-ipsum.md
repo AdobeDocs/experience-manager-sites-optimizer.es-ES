@@ -5,14 +5,18 @@ badgePreflightSEO: label="Comprobación preliminar - SEO" type="Caution" url="..
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '375'
+source-wordcount: '448'
 ht-degree: 1%
 ---
 # Comprobación preliminar - Lorem ipsum audit
 
 La auditoría **Lorem ipsum** detecta el texto de marcador de posición que ha quedado en el contenido de la página.
+
+>[!NOTE]
+>
+>La auditoría Lorem ipsum está en desuso. En su lugar, use la [auditoría de búsqueda de términos](./term-search.md). La búsqueda de términos debe estar habilitada para su sitio antes de que pueda utilizarla. Configure `lorem ipsum` como término de búsqueda para continuar comprobando esta frase de marcador de posición. Aunque ambas auditorías están habilitadas, cada ubicación coincidente se notifica en **Lorem ipsum** y **Term search**, hasta que se elimine la auditoría Lorem ipsum.
 
 ## Por qué es importante
 
@@ -37,7 +41,7 @@ La auditoría busca la frase &quot;lorem ipsum&quot; en cualquier combinación d
 
 ## Limitaciones conocidas
 
-* **Solo &quot;lorem ipsum&quot;:** no se detecta ningún otro texto de marcador de posición, como &quot;TBD&quot; u otras palabras de relleno latino sin &quot;lorem ipsum&quot;.
+* **Solo &quot;lorem ipsum&quot;:** no se detecta ningún otro texto de marcador de posición, como &quot;TBD&quot; u otras palabras de relleno latino sin &quot;lorem ipsum&quot;. Para buscar palabras y frases configuradas, use la [auditoría de búsqueda de términos](./term-search.md).
 * **Resaltar en la página:** no está disponible para el título de página o los metadatos, ya que no aparecen en la página. Use **Detalles** y el cuadro **Elemento** para encontrar el texto.
 
 ## Cómo resolver

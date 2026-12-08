@@ -5,9 +5,9 @@ badgePreflightSEO: label="Comprobación preliminar - SEO" type="Caution" url="./
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '228'
+source-wordcount: '244'
 ht-degree: 0%
 ---
 # Comprobaciones: auditorías SEO
@@ -27,5 +27,6 @@ La categoría SEO incluye las siguientes auditorías:
 * [Canónico](./seo/canonical.md): revisa el vínculo canónico de la página.
 * [Tamaño del cuerpo](./seo/body-size.md): revisa la cantidad de contenido del cuerpo en la página.
 * [Lorem ipsum](./seo/lorem-ipsum.md): detecta el texto de marcador de posición que queda en el contenido.
+* [Búsqueda de términos](./seo/term-search.md): encuentra palabras y frases configuradas para su organización o sitio, con reemplazos recomendados opcionales.
 
 Algunas de estas auditorías tienen configuraciones que se pueden cambiar para el sitio, como vínculos que se van a omitir. Consulte [Configuración de auditoría de comprobaciones](../audit-settings.md).
