@@ -4,9 +4,9 @@ description: Obtenga información sobre cómo configurar las auditorías de comp
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '2010'
+source-wordcount: '2412'
 ht-degree: 0%
 ---
 # Configuración de auditoría de comprobaciones
@@ -21,6 +21,7 @@ Las siguientes auditorías tienen configuraciones:
 |---|---|---|
 | [Vínculos externos](./opportunities/seo/external-links.md) | **Dominios para omitir** | Los vínculos a estos dominios y sus subdominios no se comprueban ni registran. |
 | [Vínculos internos](./opportunities/seo/internal-links.md) | **URL que se deben ignorar** | Los vínculos que coinciden con estas entradas no se comprueban, contabilizan ni registran. |
+| [Búsqueda de términos](./opportunities/seo/term-search.md) | **Términos de búsqueda** | Busca palabras y frases configuradas, con reemplazos recomendados opcionales. |
 
 ## Abra la configuración de Comprobaciones
 
@@ -59,6 +60,7 @@ https://experience.adobe.com/#/@<org>/sites-optimizer/sites/<site id>/settings/p
 |---|---|
 | Vínculos externos | `external-links-preflight` |
 | Vínculos internos | `internal-links-preflight` |
+| **Búsqueda de términos** | `term-search` |
 
 Sin el parámetro `audit`, la página se abre con todas las auditorías contraídas. Lo mismo ocurre cuando el valor no está en la tabla o cuando la auditoría no se ejecuta para el sitio. En estos casos, la página también elimina el parámetro de la dirección URL.
 
@@ -96,9 +98,13 @@ La página muestra las entradas de ambas listas en una tabla. La columna **Ámbi
 
 La siguiente columna, con el nombre de la configuración, como **URL que se deben ignorar**, muestra la entrada. Si puede cambiar la entrada, su fila también tiene los botones editar y quitar.
 
+Para que **los dominios ignoren** y **las URL ignoren**, se aplican las siguientes reglas:
+
 * Una entrada para este sitio no puede repetir una entrada de organización porque la entrada de organización ya se aplica a este sitio. La página muestra **Esta entrada ya se aplica a la organización.**
 * Cuando se agrega una entrada de organización que la lista de este sitio ya tiene, la página quita la entrada de la lista de este sitio y se lo indica. Las listas de otros sitios no cambian.
 * Una entrada puede estar en ambas listas si se ha guardado en ambas antes. Cuando cambie la configuración de la organización y edite esta entrada, el cuadro de diálogo se iniciará en **Organización** y el cambio reemplazará a ambas copias.
+
+**Términos de búsqueda** usa columnas independientes para **Texto de búsqueda** y **Reemplazo recomendado**. Una entrada de sitio puede repetir un término de búsqueda de organización para proporcionar un reemplazo diferente para ese sitio. Consulte [Búsqueda de términos: Términos de búsqueda](#term-search-search-terms).
 
 ## Agregar, cambiar y quitar entradas
 
@@ -198,3 +204,33 @@ Después de agregar una entrada, la página puede mostrar un aviso en su fila. U
 La página no agrega ninguna entrada que ya cubra una entrada más amplia. Por ejemplo, `/a` ya omite `/a#top` y `https://www.example.com/a`, por lo que no puede agregarlos. Para ignorar solo los vínculos más estrechos, elimine primero la entrada más amplia.
 
 Para obtener más información sobre la auditoría, consulte [Auditoría de vínculos internos](./opportunities/seo/internal-links.md).
+
+## Búsqueda de términos: términos de búsqueda
+
+La auditoría de búsqueda de términos encuentra las palabras y frases en **Términos de búsqueda** y recomienda el reemplazo configurado para cada uno de ellos. La configuración de **Búsqueda de términos** solo aparece cuando la auditoría está habilitada para el sitio.
+
+### Agregar un término de búsqueda
+
+1. [Abra la configuración de comprobaciones](#open-the-preflight-settings) y expanda **Búsqueda de términos**.
+1. En **Términos de búsqueda**, seleccione **Agregar**.
+1. Escriba **texto de búsqueda**, con un máximo de 200 caracteres. Este campo es obligatorio. Los espacios en blanco iniciales y finales se eliminan, y los espacios en blanco consecutivos se convierten en un espacio único.
+1. Si lo desea, escriba **reemplazo recomendado**, con un máximo de 500 caracteres. Déjelo vacío para pedir a los autores que revisen el texto coincidente sin recomendar una redacción específica.
+1. Si puede cambiar la configuración de la organización, elija **Se aplica a**: **Este sitio** u **Organización**.
+1. Select **Agregar** y **Guardar** para la auditoría. Confirme los cambios en toda la organización cuando se le solicite.
+
+Cada lista admite hasta 100 términos, de modo que un sitio puede utilizar hasta 200 términos en todas las listas de sitios y organizaciones. Se rechaza un reemplazo recomendado que es idéntico al texto de búsqueda después de la normalización de espacios en blanco. Se permite un reemplazo que cambie solamente el uso de mayúsculas, como `tbd` a `TBD`.
+
+### Combinación de los términos del sitio y de la organización
+
+La auditoría comprueba los términos de ambas listas. El texto de búsqueda se compara independientemente de las mayúsculas y minúsculas al combinar entradas:
+
+* Un término de sitio que no está en la lista de organizaciones agrega otro término que se debe comprobar.
+* Una entrada de sitio con el mismo texto de búsqueda anula el reemplazo recomendado por la organización cuando el sitio proporciona un reemplazo.
+* Un reemplazo de sitio en blanco mantiene el reemplazo de la organización. La tabla identifica el reemplazo como heredado.
+* Al eliminar una entrada de sitio, se restaura la entrada de organización si existe. Esto no impide que la auditoría compruebe el término de la organización.
+
+Use los botones Editar y Eliminar para cambiar las entradas existentes y luego seleccione **Guardar**. La configuración se aplica a la siguiente ejecución de comprobación preliminar. Select **Vuelva a analizar** para comprobar una página con los términos guardados.
+
+No hay términos integrados. Si ambas listas están vacías, se mostrará una auditoría de búsqueda de términos habilitada como superada porque no hay nada que buscar.
+
+Para obtener reglas de coincidencia e instrucciones para resolver los resultados, consulte [Auditoría de búsqueda de términos](./opportunities/seo/term-search.md).
