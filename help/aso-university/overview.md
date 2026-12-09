@@ -1,10 +1,10 @@
 ---
 title: Adobe Sites Optimizer University
 description: Conozca la optimización de los sitios web y los conceptos básicos de SEO y cómo actuar en función de las oportunidades de Adobe Experience Manager Sites Optimizer con Sites Optimizer University.
-source-git-commit: 99ccecc04e1f8e3d78062363c17a97ee7835d12e
+source-git-commit: 9724d0afbf496fe1c98dd1f73e10f6be5e889adf
 workflow-type: tm+mt
-source-wordcount: '513'
-ht-degree: 2%
+source-wordcount: '517'
+ht-degree: 3%
 ---
 
 # Adobe Sites Optimizer University
@@ -27,7 +27,7 @@ Explore los desarrollos en búsqueda e IA, y comprenda lo que significan para su
 
 Aprenda cómo los agentes de IA personales interactúan con los sitios web y cómo prepararse para sus visitas.
 
-[Ver](news-and-insights/what-is-a-personal-ai-agent.md)
+[Próximamente](news-and-insights/what-is-a-personal-ai-agent.md)
 :::
 :::card
 ![Panel de preparación para la optimización del agente personal](news-and-insights/assets/how-to-optimize-websites-for-personal-ai-agents/how-to-optimize-websites-for-personal-ai-agents-01-pao-readiness.png)
@@ -36,7 +36,7 @@ Aprenda cómo los agentes de IA personales interactúan con los sitios web y có
 
 Obtenga información sobre cómo ayudar a los agentes a acceder, leer y utilizar el sitio y comprobar si pueden completar tareas.
 
-[Lectura](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
+[Próximamente](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
 :::
 :::card
 ![¿Qué es Poppy: el protocolo de agente personal?](https://images-tv.adobe.com/mpcv3/14178/3509193/d8195c30-94b5-4070-859b-b9dda5515d1d/0d6e1a65a80a4641bf87e9b6b46e72e8_1796408409-1920x1080.jpg)
@@ -45,7 +45,7 @@ Obtenga información sobre cómo ayudar a los agentes a acceder, leer y utilizar
 
 Descubra cómo las empresas pueden trabajar con agentes de IA personales y cómo los clientes controlan el acceso.
 
-[Ver](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
+[Próximamente](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
 :::
 :::card
 ![Qué es WebMCP](https://images-tv.adobe.com/mpcv3/14179/3509194/d8195c30-94b5-4070-859b-b9dda5515d1d/66bc7d2d6ac04901b51c0edf1769e5ef_1796409240-1920x1080.jpg)
@@ -54,7 +54,7 @@ Qué es WebMCP
 
 Descubra cómo los sitios web pueden exponer las herramientas que los agentes pueden utilizar en el explorador.
 
-[Ver](news-and-insights/what-is-webmcp.md)
+[Próximamente](news-and-insights/what-is-webmcp.md)
 :::
 ::::
 
