@@ -5,9 +5,9 @@ badgePreflightSEO: label="Comprobación preliminar - SEO" type="Caution" url="..
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
+source-git-commit: b9b85a69fbf835d4e9e3268803f690b53e1d4e6e
 workflow-type: tm+mt
-source-wordcount: '1406'
+source-wordcount: '1621'
 ht-degree: 0%
 ---
 # Comprobación preliminar - Auditoría de vínculos internos
@@ -22,11 +22,16 @@ Un vínculo interno roto es un callejón sin salida para el lector y un rastree 
 
 La auditoría informa de una oportunidad para cada vínculo interno que tiene uno de los siguientes problemas:
 
-* **Vínculo roto:** el vínculo devuelve un error, como `Status 403` o `Status 404`, o sigue devolviendo `Status 500` o `Status 501` después de que la comprobación preliminar lo reintente. De la misma manera, se informa de un vínculo que llega al error después de una redirección.
+* **Vínculo roto:** el vínculo devuelve `Status 404`, `Status 405` o `Status 410`, o bien lo redirige en un bucle o más de 20 veces. De la misma manera, se informa de un vínculo que llega a uno de estos errores después de una redirección.
 * **Vínculo no seguro:** el vínculo usa `http://` en lugar de `https://`. Cuando funciona la versión segura de la misma dirección URL, Comprobación preliminar la ofrece como sugerencia.
 * **URL del editor:** el vínculo apunta a una URL del editor de AEM en lugar de a la página de contenido. El vínculo funciona mientras crea, lo que hace que sea fácil pasarlo por alto, pero todos los visitantes aterrizan en la interfaz de creación. Las comprobaciones sugieren la dirección URL de contenido.
 * **Falta el fragmento:** el vínculo apunta a un anclaje, como `#pricing`, que la página de destino no tiene. La página sigue abriéndose, pero el lector llega en la parte superior de la misma en lugar de la sección a la que se refería, por lo que es menos grave que un vínculo roto. Si la página tiene el mismo anclaje con mayúsculas de forma diferente, la comprobación preliminar sugiere el anclaje corregido. Si la página de destino en sí está rota, se mostrará como **vínculo roto**.
-* **Vínculo no verificado:** la comprobación agotó el tiempo de espera o produjo un error de red, o el vínculo siguió devolviendo `Status 429` (demasiadas solicitudes) o un error de servidor distinto de `Status 500` o `Status 501`, como `Status 503`. La comprobación preliminar no puede comprobar si el vínculo funciona, por lo que le pide que lo compruebe usted mismo en lugar de informar de que está dañado.
+* **Vínculo no verificado:** La comprobación preliminar no puede comprobar si el vínculo funciona, por lo que le pide que compruebe el vínculo usted mismo en lugar de notificarlo como dañado. Esto sucede cuando:
+  * La comprobación agota el tiempo de espera o produce un error de red.
+  * El vínculo le pide que inicie sesión: devuelve `Status 401` o le redirige a la página de inicio de sesión.
+  * El vínculo devuelve `Status 403` (es posible que no tenga acceso a la página), `Status 429` (demasiadas solicitudes) o un error del servidor, como `Status 500` o `Status 503`.
+  * La auditoría se queda sin tiempo antes de terminar de comprobar el vínculo.
+  * La comprobación preliminar no solicita el vínculo porque no es seguro, por ejemplo un vínculo a una ruta de acceso del sistema de AEM como `/libs`.
 
 Un vínculo que se resuelve correctamente no se marca, aunque tenga varias redirecciones en camino. Tampoco lo es un vínculo que redirija a un sitio diferente, ya que ya no es un vínculo interno.
 
@@ -43,11 +48,17 @@ La auditoría omite dos tipos de vínculos:
 
 ## Comprobación de los vínculos
 
-La auditoría comprueba los vínculos de la sesión de creación para que los vea como ha iniciado sesión para verlos. Una página que solo existe en la instancia de autor se resuelve correctamente en lugar de parecer rota. Dado que el sitio se está ejecutando y usted ha iniciado sesión, un error como `Status 403` o `Status 500` indica un problema con la página vinculada.
+La auditoría comprueba los vínculos de la sesión de creación para que los vea como ha iniciado sesión para verlos. Una página que solo existe en la instancia de autor se resuelve correctamente en lugar de parecer rota. Dado que el sitio se está ejecutando y usted ha iniciado sesión, un error como `Status 404` señala a un problema con la página vinculada.
+
+Los vínculos a la página que está editando, incluidos los vínculos a una sección de la misma página, se contrastan con la página cuando la comprobación preliminar la capturó. La comprobación preliminar no vuelve a cargar la página. En un sitio de Universal Editor, un vínculo a la página que tiene una entrada en la hoja de redirecciones sigue ese redireccionamiento.
 
 Los vínculos que el verificador de vínculos de AEM ya ha marcado como no válidos se incluyen en la auditoría, aunque el editor elimine el vínculo en el que se puede hacer clic de la página. A continuación, se vuelven a comprobar en lugar de asumir una confianza, por lo que no se informa de ningún vínculo que haya comenzado a funcionar.
 
-Cuando una comprobación agota el tiempo de espera, produce un error de red o devuelve `Status 429` o un error de servidor, la comprobación preliminar reintenta el vínculo hasta dos veces más. No se informa de ningún vínculo que funcione en un reintento.
+Cada vínculo dura hasta 30 segundos. Una comprobación que agota el tiempo de espera no se vuelve a intentar. Una comprobación que produce un error de red o de servidor se vuelve a intentar una vez. No se informa de ningún vínculo que funcione en el reintento.
+
+Un vínculo que Preflight no puede comprobar no detiene la auditoría. Informes de comprobación preliminar que se vinculan como no verificados y comprueban el resto. La auditoría no se puede completar cuando la sesión de inicio de sesión ya no es válida, por ejemplo, cuando todos los vínculos a los que respondió la instancia de autor le pidieron que iniciara sesión. Ver [auditorías que no se pudieron completar](../../audit-results.md#audits-that-could-not-be-completed).
+
+En un sitio lento, la auditoría puede tardar varios minutos. Si la auditoría se queda sin tiempo, los vínculos que ya ha comprobado conservan sus resultados. Los vínculos que no terminó de comprobar se registran como no verificados, no como aprobados.
 
 Se informa de una oportunidad por cada lugar donde aparece un vínculo, por lo que un vínculo incorrecto utilizado en tres puntos le ofrece tres instancias que corregir, cada una de las cuales resalta su propio punto en la página. Cuando uno de esos puntos tiene más de un problema, la comprobación preliminar los muestra juntos en una tarjeta.
 

@@ -5,9 +5,9 @@ badgePreflightSEO: label="Comprobación preliminar - SEO" type="Caution" url="..
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: 1d3d299266bed96d5160a86345804232b1aa8f3e
 workflow-type: tm+mt
-source-wordcount: '574'
+source-wordcount: '585'
 ht-degree: 0%
 ---
 # Comprobación preliminar: auditoría canónica
@@ -26,7 +26,7 @@ La auditoría comprueba la existencia de problemas en tres ámbitos:
 
 * **Tanto si la página tiene un vínculo canónico:** falta el vínculo canónico, como si la página tiene más de uno. Se informa de varios vínculos canónicos que apuntan a direcciones URL diferentes por separado, ya que los motores de búsqueda pueden ignorarlas todas.
 * **Si la etiqueta está configurada correctamente:** la etiqueta está fuera de `<head>`, no tiene un atributo `href` o está vacía, o lleva un atributo como `hreflang`, `media` o `type` que puede hacer que los motores de búsqueda la ignoren.
-* **Indica si la dirección URL es correcta:** la dirección URL canónica es relativa en lugar de absoluta, contiene letras mayúsculas en la ruta de acceso o en la cadena de consulta, usa `http://` en lugar de `https://` o señala a una página diferente de la que está editando.
+* **Indica si la dirección URL es correcta:** la dirección URL canónica no es una dirección URL de página web (como un vínculo `mailto:` o `javascript:`), difiere de la dirección URL de la página solo en el caso de las cartas, utiliza `http://` en lugar de `https://` o apunta a una página diferente de la que está editando.
 
 ## Comparación de la URL canónica
 
@@ -39,4 +39,4 @@ Las comprobaciones se ejecutan en páginas de vista previa, cuyo host suele ser 
 
 ## Cómo resolver
 
-Cuando la auditoría encuentra oportunidades, cada una describe el problema y el cambio recomendado. En la mayoría de los casos, la página debe tener exactamente un vínculo canónico, en `<head>`, con una dirección URL absoluta de `https://` con una ruta de acceso en minúsculas que apunte a la propia página. Si la página señala intencionadamente a otra página como su versión canónica, por ejemplo, una copia duplicada o compatible con la impresora, puede dejarla tal cual. La auditoría seguirá informando. Para obtener información sobre cómo revisar y resolver oportunidades, consulte [Resultados de auditoría en comprobaciones](../../audit-results.md).
+Cuando la auditoría encuentra oportunidades, cada una describe el problema y el cambio recomendado. En la mayoría de los casos, la página debe tener exactamente un vínculo canónico, en `<head>`, con una dirección URL absoluta de `https://` que apunte a la propia página y utilice el mismo tipo de letra que la dirección URL de la página. Si la página señala intencionadamente a otra página como su versión canónica, por ejemplo, una copia duplicada o compatible con la impresora, puede dejarla tal cual. La auditoría seguirá informando. Para obtener información sobre cómo revisar y resolver oportunidades, consulte [Resultados de auditoría en comprobaciones](../../audit-results.md).
