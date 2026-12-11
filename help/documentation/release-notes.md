@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 62db8d01393546fd61d7e7307f7fa1d9a5fa07bf
+source-git-commit: 82dab18ce2ef5c3886ef134ad93f639a9c99c9ae
 workflow-type: tm+mt
-source-wordcount: '6220'
+source-wordcount: '6715'
 ht-degree: 1%
 ---
 
@@ -19,13 +19,35 @@ Esta página documenta las últimas actualizaciones, nuevas funciones y mejoras 
 
 Las características marcadas **(acceso anticipado)** están disponibles bajo petición; póngase en contacto con el equipo de su cuenta o con el ingeniero de éxito del cliente para habilitarlas en su organización.
 
-## Del 30 de noviembre al 2 de diciembre de 2026 {#november-30-december-2-2026}
+## Del 7 al 9 de diciembre de 2026 {#december-7-9-2026}
+
+### Mejoras
+
+- **Clasificación de problema de accesibilidad**: identifique los resultados de las prácticas recomendadas y los problemas que requieren revisión manual cuando los resultados están disponibles, con etiquetas coherentes en los detalles, informes y exportaciones del problema.
+- **Detalles de validación de etiquetas ARIA**: antes de la implementación, vea cuándo se comprobaron las etiquetas propuestas en el sitio sin cambiarlas, en lugar de hacerlo en una copia.
+- **Cobertura de tráfico de agente personal (acceso anticipado)**: revise el tráfico de agente Claude cuando esté disponible y vea cuándo comenzó el recuento, sin tratar los días no medidos anteriores como tráfico cero.
+- **Contabilidad de tráfico de protocolo de agente personal (acceso anticipado)**: los totales de tráfico, las tasas de éxito y los detalles del gráfico ahora incluyen comprobaciones de archivos de protocolo de los agentes cuando se cuentan esas solicitudes, con explicaciones cuando solo contribuyen las comprobaciones de algunos agentes.
+
+### Correcciones de errores
+
+- Se han restaurado las acciones **Ver** para la directiva de seguridad de contenido, los permisos de sitios web, las vulnerabilidades de sitios web y los problemas de scripts entre sitios.
+- Ahora, las conclusiones de los permisos del informe de perspectivas muestran a los usuarios afectados, las rutas y los permisos recomendados, y los resultados de la Política de seguridad de contenido y Core Web Vitals muestran recomendaciones más claras.
+- Los proyectos que solo contienen sitios a los que ya no puede acceder ahora están ocultos antes de abrir el selector de proyectos o de que seleccione un valor predeterminado.
+- Un error temporal de conexión o de servidor ya no quita un elemento de navegación de optimización del agente personal disponible para el resto de la sesión.
+- La preparación para agente personal conserva las comprobaciones cuando no se puede llegar a un sitio y distingue los problemas de conexión o certificado de los tiempos de espera y las solicitudes bloqueadas.
+- La preparación personal del agente ya no muestra fechas de prueba siguientes sin confirmar ni promete un programa de prueba semanal.
+- La optimización del agente personal mantiene el tráfico oculto cuando no hay ninguna actividad compatible disponible y muestra sus pestañas sin cambiar la selección después de la carga. Las vistas de tareas, los filtros y los detalles de implementación ya no provocan saltos de página ni espacios vacíos grandes.
+- Personal Agent Site comprueba los encabezados y los recuentos de comprobaciones bloqueadas ahora se pueden leer con anchos reducidos.
+- El tráfico de agentes personales ahora retiene el período de registro disponible completo cuando una fuente incluida en la muestra no agrega agentes medidos, en lugar de acortar innecesariamente la ventana de creación de informes.
+
+## Del 30 de noviembre al 6 de diciembre de 2026 {#november-30-december-6-2026}
 
 ### Nuevas funciones
 
 - **Vista previa de informes de perspectivas de Sites Optimizer (acceso anticipado)**: los usuarios de prueba pueden abrir un informe desde Inicio para revisar oportunidades de optimización adicionales, clasificadas por el valor anual proyectado, con indicadores de prioridad claros y resúmenes de valor compactos.
 - **Actualización del contenido**: compare el contenido original con las actualizaciones sugeridas, edite el texto de reemplazo e implemente las actualizaciones elegibles después de una comprobación de acceso a la edición. Revise las sugerencias omitidas y las actualizaciones implementadas en las pestañas dedicadas.
 - **Seguimiento del progreso del problema (acceso anticipado)**: efectúe el seguimiento de los problemas restantes y resueltos con el progreso general y los desgloses de categoría. Los totales se mantienen estables cuando cambia de tipo de oportunidad.
+- **Recorrido de implementación de vínculos rotos (acceso anticipado)**: siga un tutorial interactivo de selección de correcciones, revisión de dónde escribe la implementación los cambios y búsqueda de correcciones implementadas.
 
 ### Mejoras
 
@@ -35,11 +57,18 @@ Las características marcadas **(acceso anticipado)** están disponibles bajo pe
 - **Implementación de Call-to-action en el Administrador de varios sitios de AEM (acceso anticipado)**: al implementar una corrección para un call to action que falta sobre el pliegue, elija la página de origen o la copia local y revise las consecuencias de herencia y los permisos de destino.
 - **Disponibilidad de configuración de comprobaciones**: ahora la configuración solo muestra las auditorías de comprobaciones habilitadas para el sitio seleccionado, para que pueda centrarse en las comprobaciones que se ejecutarán.
 - **Solicitudes de acceso completo de agente personal**: los usuarios de prueba pueden solicitar acceso de optimización de agente personal completo incluso después de ponerse en contacto con ventas para obtener información sobre otra funcionalidad y ver quién solicitó acceso y cuándo.
+- **Revisión de correcciones del agente personal (acceso anticipado)**: abra la oportunidad relevante a partir de un hallazgo de preparación y vea si las sugerencias se aplican a sus páginas, a otras páginas o a correcciones que esperan una nueva prueba.
+- **Guía de corrección para agentes personales (acceso anticipado)**: obtenga instrucciones específicas para las barreras de consentimiento de cookies y el contenido que los agentes no pueden leer sin JavaScript.
+- **Diagnósticos de protocolo de agente personal (acceso anticipado)**: identifique la dirección del archivo de protocolo que ha fallado y a la que una redirección ha enviado la solicitud.
+- **Comprobaciones de preparación bloqueadas (acceso anticipado)**: distingue las comprobaciones que el sitio rechazó de las que no se han ejecutado, con detalles que le ayudarán a resolver el problema de acceso.
 
 ### Correcciones de errores
 
 - El tráfico de agente personal ahora conserva las mediciones de los días de registro completos cuando otros días están incompletos, identifica los días excluidos y hace accesibles las advertencias de datos mediante clic, toque o teclado.
-- La optimización del agente personal ahora oculta el tráfico cuando no tiene mediciones u otra actividad compatible que mostrar, manteniendo el enfoque en la preparación.
+- Tráfico de agente personal ya no informa de una tendencia ascendente o descendente impulsada por un solo día inusualmente ocupado y explica cuándo hay demasiadas pocas visitas disponibles para mostrar la ruta de una tarea.
+- Las correcciones válidas de los vínculos rotos ya no se bloquean incorrectamente de la implementación en Dispatcher.
+- Las páginas de los sitios de un proyecto ya no desaparecen detrás de una pantalla de carga cuando se actualiza la lista de proyectos.
+- Las ediciones de actualización de contenido ahora se vuelven a abrir con el texto guardado actual, evitan falsas advertencias de conflicto y restauran correctamente la reescritura de IA cuando revierte una edición.
 - La documentación del Centro de ayuda y los vínculos de las notas de la versión ahora se abren en el idioma seleccionado cuando Experience League los admite.
 - Las etiquetas de estado de ámbito de auditoría ahora se ajustan en lugar de cortarse.
 
